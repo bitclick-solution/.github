@@ -37,7 +37,7 @@ No somos partners de ningún proveedor de modelos de IA ni cobramos comisión po
 ## Sistemas en producción
 
 - **[Publiexpe](https://publiexpe.com).** Merchandising y regalo de empresa B2B. Presupuestos, pedidos y catálogo automatizados de punta a punta, con recuperación de carritos abandonados y conectados a Factusol. Medido en Publiexpe: más de 60 horas al mes liberadas, más del 15 % de los carritos abandonados recuperados y más de 15.000 referencias de catálogo cruzadas. [Caso completo](https://bitclick.solutions/casos/publiexpe).
-- **[Agrodelta](https://agrodelta.com).** Trading de commodities agrícolas y químicos. Plataforma de inteligencia de mercado con previsión de precios propia, consulta en lenguaje natural sobre su documentación interna y API pública para terceros.
+- **[Agrodelta](https://agrodelta.com).** Trading de commodities agrícolas y químicos. Plataforma de inteligencia de mercado con previsión de precios propia y consulta en lenguaje natural sobre su documentación interna.
 
 ## Stack habitual
 
